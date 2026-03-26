@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.conda/
+.venv/
+venv/
+env/
+
+# PaddleOCR / PaddlePaddle cache
+~/.paddlex/
+
+# Output
+result.json
+*.log
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
